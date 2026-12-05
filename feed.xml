@@ -6,20 +6,20 @@
   <description>필라델피아 한인침례교회 박정호 목사 개인 묵상 음성입니다. 링크를 아는 사람만 접근하는 비공개 피드입니다.</description>
   <language>ko</language>
   <itunes:block>Yes</itunes:block>
-  <lastBuildDate>Sat, 28 Nov 2026 14:32:39 -0500</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:50:21 -0500</lastBuildDate>
   <item>
-   <title>묵상영어_2026-11-30_slow</title>
-   <description>묵상영어_2026-11-30_slow</description>
-   <enclosure url="https://philabaptist.github.io/pkbc-devotional-podcast/%EB%AC%B5%EC%83%81%EC%98%81%EC%96%B4_2026-11-30_slow.mp3" length="953568" type="audio/mpeg"/>
-   <guid isPermaLink="false">묵상영어_2026-11-30_slow</guid>
-   <pubDate>Thu, 26 Nov 2026 07:38:11 -0500</pubDate>
+   <title>묵상영어_2026-12-07_slow</title>
+   <description>묵상영어_2026-12-07_slow</description>
+   <enclosure url="https://philabaptist.github.io/pkbc-devotional-podcast/%EB%AC%B5%EC%83%81%EC%98%81%EC%96%B4_2026-12-07_slow.mp3" length="1206144" type="audio/mpeg"/>
+   <guid isPermaLink="false">묵상영어_2026-12-07_slow</guid>
+   <pubDate>Thu, 03 Dec 2026 08:04:27 -0500</pubDate>
   </item>
   <item>
-   <title>묵상영어_2026-11-30_normal</title>
-   <description>묵상영어_2026-11-30_normal</description>
-   <enclosure url="https://philabaptist.github.io/pkbc-devotional-podcast/%EB%AC%B5%EC%83%81%EC%98%81%EC%96%B4_2026-11-30_normal.mp3" length="794880" type="audio/mpeg"/>
-   <guid isPermaLink="false">묵상영어_2026-11-30_normal</guid>
-   <pubDate>Thu, 26 Nov 2026 07:38:09 -0500</pubDate>
+   <title>묵상영어_2026-12-07_normal</title>
+   <description>묵상영어_2026-12-07_normal</description>
+   <enclosure url="https://philabaptist.github.io/pkbc-devotional-podcast/%EB%AC%B5%EC%83%81%EC%98%81%EC%96%B4_2026-12-07_normal.mp3" length="1005408" type="audio/mpeg"/>
+   <guid isPermaLink="false">묵상영어_2026-12-07_normal</guid>
+   <pubDate>Thu, 03 Dec 2026 08:04:26 -0500</pubDate>
   </item>
  </channel>
 </rss>
